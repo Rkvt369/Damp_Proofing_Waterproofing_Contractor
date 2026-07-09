@@ -804,7 +804,7 @@ a {
 
 /* --- Hero Background Image Banner --- */
 .hero.hero-banner-bg {
-  background-image: linear-gradient(rgba(15, 23, 42, 0.78), rgba(15, 23, 42, 0.78)), url('../images/home1-hero.jpg');
+  background-image: linear-gradient(rgba(15, 23, 42, 0.4), rgba(15, 23, 42, 0.4)), url('../images/home1-hero.jpg');
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
@@ -812,7 +812,7 @@ a {
 
 /* Light theme adjustments for hero banner overlay */
 body:not(.dark-theme) .hero.hero-banner-bg {
-  background-image: linear-gradient(rgba(248, 250, 252, 0.88), rgba(248, 250, 252, 0.88)), url('../images/home1-hero.jpg');
+  background-image: linear-gradient(rgba(248, 250, 252, 0.5), rgba(248, 250, 252, 0.5)), url('../images/home1-hero.jpg');
 }
 
 /* --- Card Image Updates --- */
@@ -867,7 +867,7 @@ body:not(.dark-theme) .hero.hero-banner-bg {
 }
 
 body:not(.dark-theme) #hero-sec-2 {
-  background-image: linear-gradient(rgba(248, 250, 252, 0.85), rgba(248, 250, 252, 0.85)), url('../images/home2-hero.jpg');
+  background-image: linear-gradient(rgba(248, 250, 252, 0.6), rgba(248, 250, 252, 0.6)), url('../images/home2-hero.jpg');
 }
 
 /* --- Documented Client Results Grid --- */
