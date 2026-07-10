@@ -790,6 +790,12 @@ a {
     text-align: center;
   }
 
+  /* Center list items that use flexbox */
+  .grid-2col-responsive ul li {
+    justify-content: center;
+    text-align: center;
+  }
+
   .contact-grid-responsive {
     grid-template-columns: 1fr;
     gap: 30px;
@@ -1618,6 +1624,7 @@ body.dark-theme .google-map-iframe {
 
 /* Align card text when titles wrap to a second line in 1024px view */
 @media (max-width: 1024px) and (min-width: 768px) {
+
   #problems .card-title,
   #expertise .card-title,
   #maintenance .card-title,
@@ -1685,9 +1692,44 @@ body.dark-theme .google-map-iframe {
   .accordion-header {
     padding: 16px !important;
   }
+
   .accordion-body {
     padding: 0 16px 16px !important;
   }
 }
 
+/* Layout and image sizing for tablet and 1024px views */
+@media (max-width: 1024px) {
+  .card-grid-3col {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
 
+  /* Services page specific: one card per row after hero */
+  #services-grid .card-grid-3col {
+    grid-template-columns: 1fr !important;
+  }
+
+  .card-img,
+  .project-item img {
+    height: auto !important;
+    aspect-ratio: 4 / 3;
+    object-fit: cover !important;
+  }
+}
+
+/* Center the 3rd card when falling to 2 columns on tablet */
+@media (min-width: 769px) and (max-width: 1024px) {
+  .card-grid-3col > .card:nth-child(3):last-child,
+  .card-grid-3col > .project-item:nth-child(3):last-child {
+    grid-column: 1 / -1;
+    justify-self: center;
+    width: calc(50% - 15px);
+  }
+}
+
+/* Ensure mobile overrides properly cascade below 1024px overrides */
+@media (max-width: 768px) {
+  .card-grid-3col {
+    grid-template-columns: 1fr !important;
+  }
+}
